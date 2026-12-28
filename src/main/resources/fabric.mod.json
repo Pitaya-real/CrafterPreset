@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "crafterpreset",
+  "version": "${version}",
+  "name": "Crafter Preset",
+  "description": "Save a Crafter slot layout and apply it in one click.",
+  "authors": ["${author}"],
+  "license": "MIT",
+  "contact": {
+    "homepage": "${repo_url}",
+    "sources": "${repo_url}",
+    "issues": "${repo_url}/issues"
+  },
+  "icon": "assets/crafterpreset/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.crafterpreset.CrafterPresetClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
