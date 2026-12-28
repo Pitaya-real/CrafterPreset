@@ -1,0 +1,11 @@
+{
+  "crafterpreset.save": "Save",
+  "crafterpreset.apply": "Set",
+  "crafterpreset.save.tooltip": "Save the current slot layout",
+  "crafterpreset.apply.tooltip": "Apply the saved layout to this crafter",
+  "crafterpreset.saved": "Layout saved",
+  "crafterpreset.applied": "Layout applied",
+  "crafterpreset.skipped": "Skipped filled slots: %s",
+  "crafterpreset.empty": "No saved layout yet",
+  "crafterpreset.error": "Config file error"
+}

@@ -1,0 +1,11 @@
+{
+  "crafterpreset.save": "Lưu",
+  "crafterpreset.apply": "Đặt",
+  "crafterpreset.save.tooltip": "Lưu cấu hình các ô hiện tại",
+  "crafterpreset.apply.tooltip": "Đặt cấu hình đã lưu cho crafter này",
+  "crafterpreset.saved": "Đã lưu cấu hình",
+  "crafterpreset.applied": "Đã đặt cấu hình",
+  "crafterpreset.skipped": "Bỏ qua %s ô đang có đồ",
+  "crafterpreset.empty": "Chưa lưu cấu hình nào",
+  "crafterpreset.error": "Lỗi đọc/ghi file cấu hình"
+}
